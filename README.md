@@ -1,5 +1,5 @@
 # 🎮 About Me:
-hobbyist reverse engineer | modding games sometimes | learning as i go
+hobbyist reverse engineer | modding android games sometimes | learning as i go
 
 
 # 💻 Languages that I use:
